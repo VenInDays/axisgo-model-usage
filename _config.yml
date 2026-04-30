@@ -1,0 +1,4 @@
+theme: jekyll-theme-cayman
+title: AxisGo AI Model Usage
+description: Examples for loading and running inference with AxisGo AI Trainer exported models
+show_downloads: true
